@@ -741,6 +741,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .yw .ywpb{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.35)}.yw .ywpb i{display:block;width:5%;height:100%;background:#f03}
 .yw .ywb{position:absolute;top:286px;left:0;right:0;bottom:0;overflow-y:auto;background:#fff;border-radius:12px 12px 0 0;scrollbar-width:none}
 .yw .ywb::-webkit-scrollbar{display:none}
+.yw.yw_play .ywb,.yw.yw_play .ywc{top:279px}   /* 영상이 따로 재생될 때: 영상 아래 검은 틈이 안 보이게 아래 화면을 살짝 위로 */
 .yw .ywt{padding:17px 12px 0;font-size:17px;font-weight:700;letter-spacing:-.4px;line-height:1.25}
 .yw .ywm{padding:7px 12px 0;font-size:12.5px;color:#606060;white-space:nowrap;overflow:hidden;letter-spacing:-.2px}.yw .ywm b{color:#0f0f0f;font-weight:700}
 .yw .ywa{position:relative;height:32px;margin-top:16px}
@@ -755,6 +756,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .yw .ywcc .yw_pv div{font-size:12.5px;line-height:16px;letter-spacing:-.2px;max-height:32px;overflow:hidden;padding-top:0}
 .yw .ywcc .yw_pv .yw_one{white-space:nowrap;text-overflow:ellipsis;overflow:hidden;line-height:24px;max-height:24px}
 .yw .ywcc .yw_pv b{color:#065fd4;font-weight:400;margin-right:6px}
+.yw .rtw{position:relative}.yw .rtb{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.8);color:#fff;font-size:12px;font-weight:500;line-height:16px;padding:1px 4px;border-radius:4px}
 .yw .ywrc{margin-top:16px}.yw .ywrc img.rth{width:100%;display:block}
 .yw .ywrr{display:flex;gap:11px;padding:11px 12px 0;align-items:flex-start;position:relative}.yw .ywrr>img{width:36px;height:36px;border-radius:50%;flex:none}
 .yw .ywrr .yw_t{font-size:15px;font-weight:500;line-height:1.25;letter-spacing:-.2px}.yw .ywrr .yw_m{font-size:12.5px;color:#606060;margin-top:3px}
@@ -2640,12 +2642,12 @@ const YWC = [
 /* 노래 영상별 댓글 — 전부 지어낸 아이디/내용 (실제 시청자 글 아님) */
 const YWCS = {
   feat: YWC,
-  m0: [{n:"@쥐돌이", ago:"1년 전", av:"images/yw_jd.png", x:"가슴에 기니피그 54000마리 들어앉음", lk:"2.4천"}, {n:"@균작", ago:"1년 전", av:"images/yw_gj.png", x:"천사잖아내눈앞에서예쁜얼굴로노래불러주는데이게천사아니면뭐야유람천사본렌즈팝니다", lk:"1.8천"}, {n:"@밤하늘별헤는", ago:"2년 전", x:"고음 올라가는 부분에서 닭살 돋았어요 진짜", lk:"1.1천"}, {n:"@mint_cho", ago:"1년 전", x:"원곡 들었다가 여기 와서 알고리즘이 저를 데려왔네요", lk:"386"}, {n:"@소소한하루_7", ago:"2년 전", x:"몇 번째 듣는지 세는 걸 포기했습니다", lk:"142"}],
-  m1: [{n:"@우리마을에선내가이장임", ago:"8개월 전", av:"images/yw_ij.png", x:"누가미친X안되는지 보자는 노래같음", lk:"1.8천"}, {n:"@겨울잠_곰돌", ago:"7개월 전", x:"리듬 쪼개는 부분 소름… 연습 얼마나 하신 거예요", lk:"904"}, {n:"@pixel_rain99", ago:"6개월 전", x:"댓글 보러 왔다가 노래에 빠져서 한 시간째 반복 중", lk:"311"}, {n:"@하루종일_재생", ago:"5개월 전", x:"이 채널은 진짜 믿고 듣는다", lk:"87"}],
+  m0: [{n:"@쥐돌이", ago:"1년 전", av:"images/yw_jd.png", x:"가슴에 기니피그 54000마리 들어앉음", lk:"2.4천"}, {n:"@균작", ago:"1년 전", av:"images/yw_gj.png", x:"천사잖아내눈앞에서예쁜얼굴로노래불러주는데이게천사아니면뭐야유람천사본렌즈팝니다", lk:"1.8천"}, {n:"@구짱", ago:"1년 전", av:"images/yw_gu.jpg", x:"극락가는방법공유해드림 유람골든아워들으면됨 왜아무도이걸모르는거지?인생개손해보네ㅋㅋ", lk:"1.4천"}, {n:"@밤하늘별헤는", ago:"2년 전", x:"고음 올라가는 부분에서 닭살 돋았어요 진짜", lk:"1.1천"}, {n:"@mint_cho", ago:"1년 전", x:"원곡 들었다가 여기 와서 알고리즘이 저를 데려왔네요", lk:"386"}, {n:"@소소한하루_7", ago:"2년 전", x:"몇 번째 듣는지 세는 걸 포기했습니다", lk:"142"}],
+  m1: [{n:"@우리마을에선내가이장임", ago:"8개월 전", av:"images/yw_ij.png", x:"누가미친X안되는지 보자는 노래같음", lk:"1.8천"}, {n:"@구짱", ago:"7개월 전", av:"images/yw_gu.jpg", x:"아유람진짜루기특해...🫳🫳", lk:"1.2천"}, {n:"@겨울잠_곰돌", ago:"7개월 전", x:"리듬 쪼개는 부분 소름… 연습 얼마나 하신 거예요", lk:"904"}, {n:"@pixel_rain99", ago:"6개월 전", x:"댓글 보러 왔다가 노래에 빠져서 한 시간째 반복 중", lk:"311"}, {n:"@하루종일_재생", ago:"5개월 전", x:"이 채널은 진짜 믿고 듣는다", lk:"87"}],
   m2: [{n:"@우리마을에선내가이장임", ago:"1년 전", av:"images/yw_ij.png", x:"구라안치고 예수님의 최후의만찬에 앉아있는 내가 된 것 같은 커버곡임ㅜㅜ", lk:"1.3천"}, {n:"@sleepy_dduck", ago:"11개월 전", x:"숨 쉬는 타이밍까지 완벽해서 몇 번을 돌려 들었는지", lk:"618"}, {n:"@낮잠_자는_고양이", ago:"10개월 전", x:"가사 하나하나가 귀에 박힌다 ㅠㅠ", lk:"204"}, {n:"@cloud_9_ming", ago:"1년 전", x:"플레이리스트 맨 위에 고정했습니다", lk:"66"}],
-  m3: [{n:"@우리마을에선내가이장임", ago:"1년 전", av:"images/yw_ij.png", x:"아니사람목소리가어떻게이럼? ㅈㅉ섹시해서죽어버릴것같다...", lk:"1.0천"}, {n:"@amber_ssong", ago:"1년 전", x:"후렴에서 목소리 겹치는 순간 소름 ㄷㄷ", lk:"472"}, {n:"@조용한_오후", ago:"10개월 전", x:"이 노래 듣다가 정류장 지나쳤어요", lk:"158"}, {n:"@핑크_구름빵", ago:"1년 전", x:"디온님이랑 같이 한 거 더 해주세요", lk:"53"}],
-  m4: [{n:"@우리마을에선내가이장임", ago:"1년 전", av:"images/yw_ij.png", x:"이커버?안들어본사람픽시아님(사실픽시맞음)피젝스첫커버곡제발들어주세요이게근본이고최초지", lk:"862"}, {n:"@밤샘_코딩중", ago:"1년 전", x:"새벽에 틀어놓으면 작업 속도가 올라가는 노래", lk:"341"}, {n:"@little_pudding", ago:"11개월 전", x:"다 같이 부르는 거 너무 보기 좋아요", lk:"127"}, {n:"@초록_사과", ago:"1년 전", x:"마지막 부분에서 눈물 날 뻔했다", lk:"48"}],
-  m5: [{n:"@콘서트_또가고싶다", ago:"2개월 전", x:"이 무대 직접 봤는데 아직도 귀에서 안 떠나요", lk:"1.5천"}, {n:"@dal_dal_77", ago:"2개월 전", x:"둘이 호흡 맞추는 게 너무 웃기고 좋음 ㅋㅋㅋ", lk:"723"}, {n:"@포근한_이불", ago:"1개월 전", x:"회전목마 듣고 나서 하루 종일 흥얼거리는 중", lk:"256"}, {n:"@sunny_side_k", ago:"1개월 전", x:"영상으로 봐도 현장 분위기가 느껴진다", lk:"91"}]
+  m3: [{n:"@우리마을에선내가이장임", ago:"1년 전", av:"images/yw_ij.png", x:"아니사람목소리가어떻게이럼? ㅈㅉ섹시해서죽어버릴것같다...", lk:"1.0천"}, {n:"@구짱", ago:"1년 전", av:"images/yw_gu.jpg", x:"유람과 디온이 날 가지고 싸웠으면 좋겠음\n유람:너가가져\n디온:너나가져", lk:"684"}, {n:"@이종필", ago:"1년 전", av:"images/yw_jp.png", x:"유라미횽 앨범언제낼거임 페노메코 뒤를 이을건 유라미횽밖에없다", lk:"531"}, {n:"@amber_ssong", ago:"1년 전", x:"후렴에서 목소리 겹치는 순간 소름 ㄷㄷ", lk:"472"}, {n:"@조용한_오후", ago:"10개월 전", x:"이 노래 듣다가 정류장 지나쳤어요", lk:"158"}, {n:"@핑크_구름빵", ago:"1년 전", x:"디온님이랑 같이 한 거 더 해주세요", lk:"53"}],
+  m4: [{n:"@우리마을에선내가이장임", ago:"1년 전", av:"images/yw_ij.png", x:"이커버?안들어본사람픽시아님(사실픽시맞음)피젝스첫커버곡제발들어주세요이게근본이고최초지", lk:"862"}, {n:"@구짱", ago:"1년 전", av:"images/yw_gu.jpg", x:"나무면헌데 이노래만들으면운전대잡고싶어짐 그래서미리경찰서에연락함 나무면허운전할거라고", lk:"512"}, {n:"@밤샘_코딩중", ago:"1년 전", x:"새벽에 틀어놓으면 작업 속도가 올라가는 노래", lk:"341"}, {n:"@little_pudding", ago:"11개월 전", x:"다 같이 부르는 거 너무 보기 좋아요", lk:"127"}, {n:"@초록_사과", ago:"1년 전", x:"마지막 부분에서 눈물 날 뻔했다", lk:"48"}],
+  m5: [{n:"@구짱", ago:"2개월 전", av:"images/yw_gu.jpg", x:"젠장흑수염!!!! 제하하하!!!!!", lk:"1.5천"}, {n:"@dal_dal_77", ago:"2개월 전", x:"둘이 호흡 맞추는 게 너무 웃기고 좋음 ㅋㅋㅋ", lk:"723"}, {n:"@포근한_이불", ago:"1개월 전", x:"회전목마 듣고 나서 하루 종일 흥얼거리는 중", lk:"256"}, {n:"@sunny_side_k", ago:"1개월 전", x:"영상으로 봐도 현장 분위기가 느껴진다", lk:"91"}]
 };
 const ywMineMap = {};
 let ywMine = [];   // 이번에 쓴 댓글 (새로고침하면 사라져요)
@@ -2684,7 +2686,7 @@ function ytWatch(host, key){
       <i style="left:326px">${S('<path d="M12 2.500c.7 5.300 4.200 8.800 9.500 9.500-5.300.7-8.800 4.200-9.500 9.500-.7-5.300-4.200-8.800-9.500-9.500 5.300-.7 8.800-4.200 9.500-9.500z" stroke="#0f0f0f" stroke-width="1.200" stroke-linejoin="round"/>', 24)}</i>
       <i style="left:367px">${S('<circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/>', 22)}</i></div>
     <div class="ywcc" id="ywcc"><div class="yw_h">댓글<span id="ywcn">${fmtC(st.cnt)}</span></div><div id="ywdt">${dots()}</div><div class="yw_pv" id="ywpv">${pvH(0)}</div></div>
-    ${(() => { const me = /^m(\d)$/.test(key) ? +key[1] : -1, ids = [0, 1, 2, 3].filter(i => i !== me).slice(0, 2); return ids.map((i, n) => `<div class="ywrc"${n ? ' style="margin-top:20px"' : ""}><img class="rth" src="${i === 0 ? "images/yt_gh.jpg" : YY["m" + i]}" alt=""><div class="ywrr"><img src="${YY.av}" alt=""><div style="flex:1;min-width:0"><div class="yw_t">${YM[i][0]}</div><div class="yw_m">${YM[i][1]} &nbsp;${PL}${YM[i][2].replace(" · ", " &nbsp;")}</div></div></div></div>`).join(""); })()}
+    ${(() => { const me = /^m(\d)$/.test(key) ? +key[1] : -1, ids = [0, 1, 2, 3].filter(i => i !== me).slice(0, 2); return ids.map((i, n) => `<div class="ywrc"${n ? ' style="margin-top:20px"' : ""}><div class="rtw"><img class="rth" data-k="${i}" src="${i === 0 ? "images/yt_gh.jpg" : YY["m" + i]}" alt="">${i ? `<span class="rtb" hidden>${["3:33", "3:35", "3:38", "3:39", "3:00", "4:18"][i]}</span>` : ""}</div><div class="ywrr"><img src="${YY.av}" alt=""><div style="flex:1;min-width:0"><div class="yw_t">${YM[i][0]}</div><div class="yw_m">${YM[i][1]} &nbsp;${PL}${YM[i][2].replace(" · ", " &nbsp;")}</div></div></div></div>`).join(""); })()}
     <div style="height:60px"></div></div>
    <div class="ywc" id="ywc"><div class="yw_gr"></div><div class="yw_tt">댓글</div>${S('<circle cx="12" cy="12" r="10" fill="none" stroke="#0f0f0f" stroke-width="2"/><circle cx="12" cy="7.300" r="1.300"/><path d="M10.300 10.500h2.300v6h1.400v1.200h-4.100v-1.200h1.300v-4.800h-.9z"/>', 26).replace("<svg", '<svg class="yw_inf"')}<div class="yw_xx" id="ywx">${S('<path d="m5 5 14 14M19 5 5 19" stroke="#0f0f0f" stroke-width="2.200" stroke-linecap="round"/>', 24)}</div>
     <div class="yw_ch"><div class="yw_on">인기순</div><div>회원</div><div>최신순</div></div><div class="yw_ln"></div>
@@ -2692,6 +2694,11 @@ function ytWatch(host, key){
     <div class="ywl" id="ywl">${list()}</div><div class="ywic"><div class="ywin" id="ywin">댓글 올리기...</div></div></div>
    <div class="yw_sn" id="ywsn"></div>`;
   const close = () => { clearInterval(st.tm); if(st.au) clearInterval(st.au); document.removeEventListener("keydown", kd); ov.remove(); restoreBar(); };
+  /* 추천 영상 썸네일: 깃허브에서는 유튜브의 큰 썸네일을 쓰고 작은 시간 표시를 따로 달아요 (실패하면 원래 사진) */
+  if(YT_EMBED) q(".ywb").querySelectorAll("img.rth[data-k]").forEach(im => { const k = +im.dataset.k; if(!k) return; const orig = im.getAttribute("src"), bd = im.nextElementSibling; let bk = false;
+    const back = () => { if(!bk){ bk = true; im.src = orig; if(bd) bd.hidden = true; } };
+    im.onerror = back; im.onload = () => { if(!bk && im.naturalWidth < 400) back(); else if(!bk && bd) bd.hidden = false; };
+    im.src = "https://i.ytimg.com/vi/" + YWV["m" + k].id + "/maxresdefault.jpg"; });
   /* 영상 */
   if(YT_EMBED && V.yt){ const pi = q(".ywpo"), fb = V.poster; let bk = false;
     const back = () => { if(!bk){ bk = true; pi.src = fb; } };
@@ -2699,7 +2706,7 @@ function ytWatch(host, key){
     pi.src = "https://i.ytimg.com/vi/" + V.id + "/maxresdefault.jpg"; }
   q("#ywcv").onclick = close;
   q("#ywpl").onclick = () => {
-    if(YT_EMBED){ const p = q(".ywp"); p.innerHTML = `<iframe referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/${V.id}?playsinline=1&rel=0&autoplay=1&origin=${location.origin}" style="position:absolute;left:0;top:62px;width:402px;height:226px;border:0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><div id="ywsh" style="position:absolute;left:0;top:62px;width:262px;height:66px;z-index:2"></div><div class="ywcv" id="ywcv2" style="z-index:3">${S('<path d="m6 9 6 6 6-6" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/>', 26)}</div>`; q("#ywcv2").onclick = close; }
+    if(YT_EMBED){ ov.classList.add("yw_play"); const p = q(".ywp"); p.innerHTML = `<iframe referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/${V.id}?playsinline=1&rel=0&autoplay=1&origin=${location.origin}" style="position:absolute;left:0;top:62px;width:402px;height:226px;border:0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><div id="ywsh" style="position:absolute;left:0;top:62px;width:262px;height:66px;z-index:2"></div><div class="ywcv" id="ywcv2" style="z-index:3">${S('<path d="m6 9 6 6 6-6" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/>', 26)}</div>`; q("#ywcv2").onclick = close; }
   };
   /* 좋아요 / 싫어요 */
   const bset = () => { q('[data-b="l"]').innerHTML = up(st.l, 24); q('[data-b="d"]').innerHTML = dn(st.d, 24); };
@@ -4241,6 +4248,22 @@ drawDots(); drawBadges(); fit(); go("lock");
   window.addEventListener("load", () => { setTimeout(() => { try{ showYT(); go("app"); setTimeout(() => { const t = document.querySelector('[data-yw="' + key + '"]'); if(t) t.click(); }, 2600); }catch(e){ console.error(e); } }, 400); }); })();
 </script>
 </body>
+</html>
+
+</html>
+
+</html>
+
+</html>
+
+</html>
+
+</html>
+
+</html>
+
+</html>
+
 </html>
 
 </html>
