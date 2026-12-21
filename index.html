@@ -354,7 +354,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .tw .twph .twx-ti b{font-size:18px;line-height:22px;font-weight:800}.tw .twph .twx-ti span{font-size:13.500px;line-height:16px;opacity:.85}
 .tw .twph .twx-mo{position:absolute;left:253px;top:70px;width:40px;height:40px;border-radius:20px;background:rgba(55,38,80,.5);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:1px;z-index:3}
 .tw .twph .twx-fo{position:absolute;left:301px;top:70px;width:85px;height:40px;border-radius:20px;background:rgba(55,38,80,.5);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:700;z-index:3}
-.tw .twbk0{position:absolute;left:12px;top:70px;width:46px;height:46px;z-index:13;cursor:pointer}
+.tw .twbk0,.tw .twsr0{position:absolute;top:68px;width:39px;height:39px;border-radius:50%;background:rgba(58,42,84,.55);display:flex;align-items:center;justify-content:center;z-index:13;cursor:pointer}.tw .twbk0{left:16px}.tw .twsr0{right:16px}
 .tw .twfab{position:absolute;right:9px;bottom:96px;width:56px;height:56px;border-radius:50%;background:#1d9bf0;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(0,0,0,.25);z-index:14;cursor:pointer}
 .tw .twnav{position:absolute;left:0;right:0;bottom:0;height:84px;background:#fff;border-top:1px solid #eff3f4;display:flex;z-index:13;box-sizing:border-box}
 .tw .twnav div{flex:1;display:flex;justify-content:center;padding-top:12px;color:#0f1419}
@@ -3609,16 +3609,16 @@ function showX(){
     <img class="twav" src="${TWI.av}" alt="">
     <div class="twin"><div class="twx-nm">유람【PJX】</div><div class="twx-hd">@YuramCharon</div><div class="twx-bio">${bio}</div>
      <div class="twx-lk"><span style="color:#536471"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#536471" stroke-width="2" stroke-linecap="round" style="vertical-align:-2px;margin-right:5px"><path d="M10 14a4 4 0 0 0 5.500 0l3-3a4 4 0 0 0-5.600-5.600l-1 1M14 10a4 4 0 0 0-5.500 0l-3 3a4 4 0 0 0 5.600 5.600l1-1"/></svg><a href="https://chzzk.naver.com/5d68142291810fa1a2a0dfa90a688362" target="_blank" rel="noopener" style="text-decoration:none"><i class="twb">chzzk.naver.com/5d68142291810f…</i></a></span><span style="color:#536471"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#536471" stroke-width="2" stroke-linecap="round" style="vertical-align:-2px;margin-right:4px"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>2024년 11월에 가입함 ›</span></div>
-     <div class="twx-fw"><b>9</b> 팔로잉 <b style="margin-left:10px">10,017</b> 팔로워</div>
+     <div class="twx-fw"><b>9</b> 팔로잉 <b style="margin-left:10px">10,836</b> 팔로워</div>
      <div class="twx-bts"><div class="twx-o">프로필 공유</div><div class="twx-f">프로필 수정</div></div></div>
     <div class="twtabs" id="twtabs">${tabIc.join("")}<i style="left:${tabLeft}px"></i><div class="twmn" id="twmn" hidden><div class="twmi" data-m="v"><span class="twck">${xMed==="v"?CK:""}</span>${TI_V}<b>동영상</b></div><div class="twmi" data-m="p"><span class="twck">${xMed==="p"?CK:""}</span>${TI_P}<b>사진</b></div></div></div>
     <div id="twlist">${xTab===0 ? posts.map((p,i)=>row(p)).join("") : xTab===1 ? rlist() : xTab===2 ? plist() : xMed==="p" ? photoList().map(p=>row(p)).join("") : XV.map(vrow).join("")}</div>
     <div style="height:110px"></div>
    </div>
    <div class="twph" id="twph"><div class="twx-bg" style="background-image:url(${TWI.banner})"></div>
-    <div class="twx-bk" id="twbk"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></div>
-    <div class="twx-ti"><b>유람【PJX】</b><span>게시물 ${total.toLocaleString()}개</span></div><div class="twx-mo">•••</div></div>
-   <div class="twbk0" id="twbk0"></div>
+    
+    <div class="twx-ti"><b>유람【PJX】</b><span>게시물 ${total.toLocaleString()}개</span></div></div>
+   <div class="twbk0" id="twbk0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></div><div class="twsr0" id="twsr0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.800-4.800"/></svg></div>
    <div class="twfab" id="twfab"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></div>
    <div class="twnav"><div><svg width="26" height="26" viewBox="0 0 24 24" fill="#0f1419"><path d="M12 2.600 3 10v10.400h6.200v-6h5.600v6H21V10z"/></svg></div><div>${sv('<circle cx="11" cy="11" r="7.500"/><path d="m21 21-4.800-4.800"/>',26)}</div><div style="position:relative">${I.gr.replace('width="24" height="24"','width="27" height="27"')}</div><div>${sv('<path d="M6 9a6 6 0 0 1 12 0c0 5 2 6 3 7H3c1-1 3-2 3-7z"/><path d="M10 20a2 2 0 0 0 4 0"/>',26)}</div><div>${sv('<path d="M21 11.500a8.400 8.400 0 0 1-12.400 7.300L3 20l1.300-4.900A8.400 8.400 0 1 1 21 11.500z"/>',26)}</div></div>
    <div class="twcm" id="twcm"></div>
@@ -3626,7 +3626,6 @@ function showX(){
   const sc = $("#twsc"), ph = $("#twph");
   sc.onscroll = () => { ph.classList.toggle("twx-on", sc.scrollTop > 110); };
   $("#twbk0").onclick = () => go("home");
-  $("#twbk").onclick = () => go("home");
   document.querySelectorAll("#twtabs .twx-tt").forEach((t,i) => t.onclick = () => { if(i===3 && xTab===3){ const mn = $("#twmn"); mn.hidden = !mn.hidden; return; } xTab = i; const top = sc.scrollTop; showX(); const s2 = $("#twsc"); s2.scrollTop = Math.max(top, 0); });
   document.querySelectorAll("#twmn .twmi").forEach(m => m.onclick = e => { e.stopPropagation(); xMed = m.dataset.m; xTab = 3; const top = sc.scrollTop; showX(); $("#twsc").scrollTop = Math.max(top, 0); });
   sc.addEventListener("click", e => { const mn = $("#twmn"); if(mn && !mn.hidden && !e.target.closest("#twmn") && !e.target.closest("#twtabs .twx-tt")) mn.hidden = true; });
