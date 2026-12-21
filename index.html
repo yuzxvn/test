@@ -756,7 +756,17 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .yw .ywcc .yw_pv div{font-size:12.5px;line-height:16px;letter-spacing:-.2px;max-height:32px;overflow:hidden;padding-top:0}
 .yw .ywcc .yw_pv .yw_one{white-space:nowrap;text-overflow:ellipsis;overflow:hidden;line-height:24px;max-height:24px}
 .yw .ywcc .yw_pv b{color:#065fd4;font-weight:400;margin-right:6px}
-.yw .rtw{position:relative}.yw .rtb{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.8);color:#fff;font-size:12px;font-weight:500;line-height:16px;padding:1px 4px;border-radius:4px}
+.yw .rtw{position:relative}.yw .rtb{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.62);color:#fff;font-size:12px;font-weight:500;line-height:16px;padding:2px 7px 2px 5px;border-radius:10px;display:flex;align-items:center;gap:3px}.yw .rtb[hidden]{display:none}.yw .rtb svg{width:12px;height:12px;fill:#fff}
+.yw .ywd{position:absolute;left:0;right:0;top:286px;bottom:0;background:#fff;border-radius:12px 12px 0 0;z-index:6;transform:translateY(103%);transition:transform .28s ease;box-shadow:0 -2px 14px rgba(0,0,0,.12);display:flex;flex-direction:column}
+.yw.yw_play .ywd{top:279px}.yw .ywd.yw_on{transform:none}
+.yw .ywd .yw_gr{position:absolute;left:181px;top:11px;width:40px;height:4px;border-radius:2px;background:#cfcfcf}
+.yw .ywd .yw_tt{position:absolute;left:16px;top:29px;font-size:20px;font-weight:500;line-height:28px}
+.yw .ywd .yw_xx{position:absolute;left:360px;top:30px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.yw .ywd .yd_sc{position:absolute;left:0;right:0;top:68px;bottom:0;overflow-y:auto;padding:0 16px 40px;scrollbar-width:none;border-top:1px solid #e5e5e5}.yw .ywd .yd_sc::-webkit-scrollbar{display:none}
+.yw .ywd .yd_t{font-size:17px;font-weight:700;letter-spacing:-.4px;line-height:1.3;margin-top:16px}
+.yw .ywd .yd_st{display:flex;justify-content:space-around;text-align:center;margin:18px 0 14px}.yw .ywd .yd_st b{display:block;font-size:17px;font-weight:700}.yw .ywd .yd_st span{font-size:12px;color:#606060}
+.yw .ywd .yd_hy{text-align:center;font-size:12.5px;color:#606060;margin:-4px 0 14px}
+.yw .ywd .yd_tx{font-size:14px;line-height:19px;white-space:pre-wrap;word-break:break-word;letter-spacing:-.2px}.yw .ywd a{color:#065fd4;text-decoration:none}
 .yw .ywrc{margin-top:16px}.yw .ywrc img.rth{width:100%;display:block}
 .yw .ywrr{display:flex;gap:11px;padding:11px 12px 0;align-items:flex-start;position:relative}.yw .ywrr>img{width:36px;height:36px;border-radius:50%;flex:none}
 .yw .ywrr .yw_t{font-size:15px;font-weight:500;line-height:1.25;letter-spacing:-.2px}.yw .ywrr .yw_m{font-size:12.5px;color:#606060;margin-top:3px}
@@ -2629,6 +2639,14 @@ const YWV = {feat:{id:"TpjMmFZVo-Q", t:"Dangerously - Charlie Puth｜유람 [COV
 /* 노래 영상 6개 (홈의 YM 목록 순서) — 조회수·몇 년 전은 홈 목록 그대로, 좋아요·댓글 수는 지어낸 값 */
 [["i1Q35ofVNvc","157만회","3.9만개","2년 전","images/yt_gh.jpg",2100],["7X6dDcbfzH4","129만회","3.2만개","8개월 전",YY.m1,1700],["B7knXmLrVSY","75만회","1.9만개","1년 전",YY.m2,920],["4_8PdsR98Rs","60만회","1.5만개","1년 전",YY.m3,640],["ee_PBrhbrdw","42만회","1.1만개","1년 전",YY.m4,430],["3_G1uRbJ_x4","49만회","1.2만개","2개월 전",YY.m5,560]].forEach((a, i) => { YWV["m" + i] = {id:a[0], t:YM[i][0], v:a[1], l:a[2], ago:a[3], poster:a[4], c:a[5]}; });
 /* 유람 채널이 아니라 PJX 채널에 올라간 영상 — 시청 화면 모양이 달라요 (채널 프사 + 구독 버튼, 해시태그) */
+YWV.m0.date = "2024. 12. 19."; YWV.m0.views = "1,576,520"; YWV.m0.tags = ["#PJX", "#유람", "#JVKE"];
+YWV.m0.desc = "Credits:\n\nDIRECTOR | GEMMA @gemmacharon\nARTIST | Yuram @YuramCharon\nMIXING & MASTERING | Yuram\nILLUSTRATION | NQPYO\nVIDEO | YY\nDESIGN | CHARON UNIVERSE\n\nORIGINAL : JVKE - golden hour\n[• JVKE - golden hour (official music video)](https://www.youtube.com/watch?v=PEM0Vs8jf1w)\n\n\n#PJX #유람 #JVKE #GOLDENHOUR #골든아워\n----------------------------------\nPJX Official Twitter(X) :: https://x.com/Charon_PJX\n카론유니버스 CHARON UNIVERSE :: https://charonuniverse.com/\n비지니스문의(Business) : universe@gysent.com";
+Object.assign(YWV.m1, {dl:"최초 공개", date:"2026. 3. 28.", views:"1,296,088", hype:"252만 하이프 포인트", desc:"Credits: \n\nARTIST | 유람(Yuram) \nILLUST |  Bii(@biigagrim)\nVIDEO | Mero(@M3ro_PV)\nEDIT | Yuram\nMIX & MASTER | Yuji, Yuram\nSONG COMPOSE | Yuji. 145\nGUITAR | TAKEYOU\nDESIGN | Hamtotoli \nSPECIAL THANKS | GEMMA\n\nOriginal : Christopher - Bad\n[• Christopher - Bad (Official Music Video)](https://www.youtube.com/watch?v=ACiyYOz0wsQ)\n\n🌙유람(Yuram)\nX : https://x.com/YuramCharon\n치지직 : https://chzzk.me/cQwaQ\n\n💫PJX\nPJX Official Twitter(X) :: https://x.com/Charon_PJX\nPJX 팬카페 Fan Cafe :: https://cafe.naver.com/charonpjx\nPJX 틱톡 :: @PJX_official_channel\n카론유니버스 CHARON UNIVERSE :: https://charonuniverse.com/pjx\n비지니스문의(Business) : universe@gysent.com"});
+Object.assign(YWV.m2, {dl:"최초 공개", date:"2025. 3. 11.", views:"755,439", tags:["#yuram", "#만찬가", "#tuki"], desc:"#만찬가 #tuki #유람 #yuram\n\nDirector : Gemma\nVocal : 유람(Yuram)\nMix & Mastering : 유람(Yuram)\nIllust : 소동\nVideo, Design : CHARON UNIVERSE\n\nOriginal : tuki. '晩餐歌'\n[• tuki.『晩餐歌』Official Music Video](https://www.youtube.com/watch?v=oZpYEEcvu5I)\n\n----------\n카론유니버스 소속 드림스케이퍼 유람입니다.\n\n🌙유람(Yuram)\nX : https://x.com/YuramCharon \n치지직 : https://chzzk.me/cQwaQ\n\n💫PJX\nPJX Official Twitter(X) :: https://x.com/Charon_PJX\nPJX 팬카페 Fan Cafe :: https://cafe.naver.com/charonpjx\nPJX 틱톡 :: @PJX_official_channel\n카론유니버스 CHARON UNIVERSE :: https://charonuniverse.com/pjx\n비지니스문의(Business) : universe@gysent.com"});
+Object.assign(YWV.m3, {dl:"최초 공개", date:"2025. 4. 26.", views:"609,437", tags:["#걘아니야", "#PJX", "#유람"], desc:"Credits:\n\nDIRECTOR | GEMMA @gemmacharon \nARTISTS | PJX (Yuram,Dion) @YuramCharon @DionCharon \nMIX & MASTER | Yuram\nILLUSTRATION | 정나랑\nVIDEO | CHARON UNIVERSE X 쿠라\nDESIGN | CHARON UNIVERSE\n\n*Original \n페노메코 - 걘 아니야 Pt.2 \nZICO - actually (걘 아니야)\n[• Actually Pt.2 (걘 아니야 Pt.2)](https://www.youtube.com/watch?v=aG-SjeP6mjk)\n[• actually (걘 아니야)](https://www.youtube.com/watch?v=SVCnivlXrhg)\n\n\n#걘아니야 #PJX #피제이엑스 #유람 #디온\n\n\n--------------------\nPJX MEMBER 🧚\n\n🧪오르(Or)\nX : https://x.com/OrCharonu / 치지직 : https://chzzk.me/MnsTo\n\n🌙유람(Yuram)\nX : https://x.com/YuramCharon / 치지직 : https://chzzk.me/cQwaQ\n\n🐾디온(Dion)\nX : https://x.com/DionCharon / 치지직 : https://chzzk.me/oIGNr\n\n⏱레보스(Revos)\nX : https://x.com/RevosCharon  / 치지직 : https://chzzk.me/bBVKZ\n--------------------\n\nPJX Official Twitter(X) :: https://x.com/Charon_PJX \nPJX 팬카페 Fan Cafe :: https://cafe.naver.com/charonpjx\nPJX 틱톡 :: @PJX_official_channel  \n카론유니버스 CHARON UNIVERSE :: https://charonuniverse.com/pjx\n비지니스문의(Business) : universe@gysent.com"});
+Object.assign(YWV.m5, {dl:"", date:"2026. 10. 5.", views:"496,964", hype:"114만 하이프 포인트", desc:"모두들 고생 많았다 ye\nThis 영상이 official 이니까 달른 영상들른 낼려주라 Thank ya\n\n\n----------\n\n🌙유람(Yuram)\nX : https://x.com/YuramCharon\n치지직 : https://chzzk.me/cQwaQ\n\n💫PJX\nPJX Official Twitter(X) :: https://x.com/Charon_PJX\nPJX 팬카페 Fan Cafe :: https://cafe.naver.com/charonpjx\nPJX 틱톡 :: @PJX_official_channel\n카론유니버스 CHARON UNIVERSE :: https://charonuniverse.com/pjx\n비지니스문의(Business) : universe@gysent.com"});
+Object.assign(YWV.m4, {dl:"최초 공개", date:"2025. 5. 3.", views:"424,534", tags:["#레보스", "#PJX", "#Beyond_the_way"], desc:"DIRECTOR | Gemma\nARTIST | PJX (Or,Revos,Dion,Yuram)\nEDIT | Lookeong\nMIX & MASTER | xSpAcE\nILLUST | Gwangtae\nRIG | SORI \nVIDEO | Yeona\nDESIGN | CHARON UNIVERSE\n\n*Original \nGiga - Beyond the way ft.Miku・Rin・Len【MV】\n[• Giga - Beyond the way ft.Miku・Rin・Len【MV】](https://www.youtube.com/watch?v=SJcgOWsDwi4&pp=0gcJCR0AztywvtLA)\n\n\n#Beyond_the_way #PJX #피제이엑스 #오르 #레보스 #디온 #유람\n\n\n--------------------\nPJX MEMBER 🧚\n\n🧪오르(Or)\nX : https://x.com/OrCharonu / 치지직 : https://chzzk.me/MnsTo\n\n🌙유람(Yuram)\nX : https://x.com/YuramCharon / 치지직 : https://chzzk.me/cQwaQ\n\n🐾디온(Dion)\nX : https://x.com/DionCharon / 치지직 : https://chzzk.me/oIGNr\n--------------------\n\nPJX Official Twitter(X) :: https://x.com/Charon_PJX \nPJX 팬카페 Fan Cafe :: https://cafe.naver.com/charonpjx\nPJX 틱톡 :: @PJX_official_channel  \n카론유니버스 CHARON UNIVERSE :: https://charonuniverse.com/pjx\n비지니스문의(Business) : universe@gysent.com"});
+Object.assign(YWV.feat, {v:"37만회", dl:"최초 공개", date:"2026. 8. 8.", views:"370,776", hype:"234만 하이프 포인트", desc:"Credits: \n\nDIRECTOR | Gemma @gemmacharon\nARTIST | 유람(Yuram) @YuramCharon \nILLUST |  YANU, sel\nVIDEO | SODICOM\nEDIT | Lookeong\nMIX & MASTER | Yuram\nDESIGN | CHARON UNIVERSE\n\nOriginal : Charlie Puth - Dangerously\n[• Charlie Puth - Dangerously [Official Video]](https://www.youtube.com/watch?v=TBXQu8ORnBQ&list=RDTBXQu8ORnBQ&index=1)\n\n\n----------\n\n🌙유람(Yuram)\nX : https://x.com/YuramCharon\n치지직 : https://chzzk.me/cQwaQ\n\n💫PJX\nPJX Official Twitter(X) :: https://x.com/Charon_PJX\nPJX 팬카페 Fan Cafe :: https://cafe.naver.com/charonpjx\nPJX 틱톡 :: @PJX_official_channel\n카론유니버스 CHARON UNIVERSE :: https://charonuniverse.com/pjx\n비지니스문의(Business) : universe@gysent.com"});
 ["m0", "m1", "m2", "m5"].forEach(k => { YWV[k].yt = 1; });   /* 깃허브에서는 유튜브가 공개한 큰 썸네일을 불러와요 (실패하면 아래 poster 사진) */
 Object.assign(YWV.m3, {l:"9.2천개", c:260, poster:"images/yw_p3.jpg", ch:{h:"@PJXCharon +2", tag:"#갠아니야", av:"images/yw_pjx3.png", left:56}});
 Object.assign(YWV.m4, {l:"7.9천개", c:361, poster:"images/yw_p4.jpg", ch:{h:"@PJXCharon", tag:"#레보스", av:"images/yw_pjx.png", left:52}});
@@ -2686,7 +2704,7 @@ function ytWatch(host, key){
       <i style="left:326px">${S('<path d="M12 2.500c.7 5.300 4.200 8.800 9.500 9.500-5.300.7-8.800 4.200-9.500 9.500-.7-5.300-4.200-8.800-9.500-9.500 5.300-.7 8.800-4.200 9.500-9.500z" stroke="#0f0f0f" stroke-width="1.200" stroke-linejoin="round"/>', 24)}</i>
       <i style="left:367px">${S('<circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/>', 22)}</i></div>
     <div class="ywcc" id="ywcc"><div class="yw_h">댓글<span id="ywcn">${fmtC(st.cnt)}</span></div><div id="ywdt">${dots()}</div><div class="yw_pv" id="ywpv">${pvH(0)}</div></div>
-    ${(() => { const me = /^m(\d)$/.test(key) ? +key[1] : -1, ids = [0, 1, 2, 3].filter(i => i !== me).slice(0, 2); return ids.map((i, n) => `<div class="ywrc"${n ? ' style="margin-top:20px"' : ""}><div class="rtw"><img class="rth" data-k="${i}" src="${i === 0 ? "images/yt_gh.jpg" : YY["m" + i]}" alt="">${i ? `<span class="rtb" hidden>${["3:33", "3:35", "3:38", "3:39", "3:00", "4:18"][i]}</span>` : ""}</div><div class="ywrr"><img src="${YY.av}" alt=""><div style="flex:1;min-width:0"><div class="yw_t">${YM[i][0]}</div><div class="yw_m">${YM[i][1]} &nbsp;${PL}${YM[i][2].replace(" · ", " &nbsp;")}</div></div></div></div>`).join(""); })()}
+    ${(() => { const me = /^m(\d)$/.test(key) ? +key[1] : -1, ids = [0, 1, 2, 3].filter(i => i !== me).slice(0, 2); return ids.map((i, n) => `<div class="ywrc"${n ? ' style="margin-top:20px"' : ""}><div class="rtw"><img class="rth" data-k="${i}" src="${i === 0 ? "images/yt_gh.jpg" : YY["m" + i]}" alt="">${i ? `<span class="rtb" hidden><svg viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>${["3:33", "3:35", "3:38", "3:39", "3:00", "4:18"][i]}</span>` : ""}</div><div class="ywrr"><img src="${YY.av}" alt=""><div style="flex:1;min-width:0"><div class="yw_t">${YM[i][0]}</div><div class="yw_m">${YM[i][1]} &nbsp;${PL}${YM[i][2].replace(" · ", " &nbsp;")}</div></div></div></div>`).join(""); })()}
     <div style="height:60px"></div></div>
    <div class="ywc" id="ywc"><div class="yw_gr"></div><div class="yw_tt">댓글</div>${S('<circle cx="12" cy="12" r="10" fill="none" stroke="#0f0f0f" stroke-width="2"/><circle cx="12" cy="7.300" r="1.300"/><path d="M10.300 10.500h2.300v6h1.400v1.200h-4.100v-1.200h1.300v-4.800h-.9z"/>', 26).replace("<svg", '<svg class="yw_inf"')}<div class="yw_xx" id="ywx">${S('<path d="m5 5 14 14M19 5 5 19" stroke="#0f0f0f" stroke-width="2.200" stroke-linecap="round"/>', 24)}</div>
     <div class="yw_ch"><div class="yw_on">인기순</div><div>회원</div><div>최신순</div></div><div class="yw_ln"></div>
@@ -2715,6 +2733,19 @@ function ytWatch(host, key){
   /* 댓글 미리보기 */
   const pv = q("#ywpv");
   st.tm = setInterval(() => { if(q("#ywc").classList.contains("yw_on")) return; pv.style.opacity = 0; setTimeout(() => { st.pv = (st.pv + 1) % 2; pv.innerHTML = pvH(st.pv); q("#ywdt").innerHTML = dots(); pv.style.opacity = 1; }, 250); }, 4500);
+  /* 설명(더보기) 시트 */
+  if(V.desc){
+    const lk = t => esc(t).replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)|(https?:\/\/[^\s<]+)|(^|\s)(#[^\s#]+)|(?<![\w.])(?<!틱톡 :: )(@[A-Za-z0-9_]+)/g, (m, a, u, raw, sp, tag, h) =>
+      a ? `<a href="${u}" target="_blank" rel="noopener">${a}</a>` : raw ? `<a href="${raw}" target="_blank" rel="noopener">${raw}</a>` : tag ? `${sp}<a href="https://www.youtube.com/hashtag/${encodeURIComponent(tag.slice(1))}" target="_blank" rel="noopener">${tag}</a>` : `<a href="https://www.youtube.com/${h}" target="_blank" rel="noopener">${h}</a>`);
+    const ds = document.createElement("div"); ds.className = "ywd";
+    ds.innerHTML = `<div class="yw_gr"></div><div class="yw_tt">설명</div><div class="yw_xx" id="ydx">${S('<path d="m5 5 14 14M19 5 5 19" stroke="#0f0f0f" stroke-width="2.200" stroke-linecap="round"/>', 24)}</div>
+      <div class="yd_sc"><div class="yd_t">${esc(V.t)}</div><div class="yd_st"><div><b>${V.l.replace("개", "")}</b><span>좋아요</span></div><div><b>${V.views || V.v.replace("회", "")}</b><span>조회수</span></div><div><b>${V.date}</b><span>${V.dl || "업로드"}</span></div></div>${V.hype ? `<div class="yd_hy">${V.hype}</div>` : ""}
+      <div class="yd_tx">${(V.tags || []).map(lk).join(" ")}${V.tags ? "\n\n" : ""}${lk(V.desc)}</div></div>`;
+    ov.appendChild(ds);
+    const openD = () => ds.classList.add("yw_on");
+    q(".ywm").style.cursor = "pointer"; q(".ywm").onclick = openD; q(".ywt").style.cursor = "pointer"; q(".ywt").onclick = openD;
+    ds.querySelector("#ydx").onclick = () => ds.classList.remove("yw_on");
+  }
   /* 댓글 시트 */
   const sh = q("#ywc");
   q("#ywcc").onclick = () => sh.classList.add("yw_on");
@@ -4248,6 +4279,16 @@ drawDots(); drawBadges(); fit(); go("lock");
   window.addEventListener("load", () => { setTimeout(() => { try{ showYT(); go("app"); setTimeout(() => { const t = document.querySelector('[data-yw="' + key + '"]'); if(t) t.click(); }, 2600); }catch(e){ console.error(e); } }, 400); }); })();
 </script>
 </body>
+</html>
+
+</html>
+
+</html>
+
+</html>
+
+</html>
+
 </html>
 
 </html>
