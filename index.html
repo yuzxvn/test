@@ -1166,6 +1166,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .cam.open .cm-grid{opacity:1}
 .cam .cm-fl{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
 .cam .cm-fl.go{animation:cmfl .36s ease-out}
+.cam .cm-fl2{position:absolute;left:0;right:0;background:#000;opacity:0;pointer-events:none;z-index:2}
+.cam .cm-fl2.go{animation:cmfl .36s ease-out}
 @keyframes cmfl{0%{opacity:1}30%{opacity:1}100%{opacity:0}}
 .cam .cm-vf.bl{animation:cmbr .8s ease}
 @keyframes cmbr{0%{filter:blur(0)}35%{filter:blur(18px)}100%{filter:blur(0)}}
@@ -4525,7 +4527,7 @@ function showCamera(){
   const g = find("사진").screen, gi = g && g.items && g.items.length ? g.items[g.items.length - 1] : null;
   const mpos = i => { const c = i % 3, r = Math.floor(i / 3); return `left:${[74,185,296][i === 12 ? 1 : c]}px;top:${[48,167,286,404,524][r]}px`; };
   el.innerHTML = `<div class="cam" id="cam">
-    <div class="cm-vf" id="cmvf"><div class="cm-cv" id="cmcv"></div><div class="cm-grid"></div><div class="cm-fl" id="cmfl"></div></div>
+    <div class="cm-vf" id="cmvf"><div class="cm-cv" id="cmcv"></div><div class="cm-grid"></div><div class="cm-fl" id="cmfl"></div></div><div class="cm-fl2" id="cmfl2"></div>
     <div class="cm-rec"><i></i><span id="cmrt">00:00:00</span></div>
     <div class="cm-top" id="cmtop"></div>
     <div class="cm-zoom" id="cmzm">${ZL.map((z,i) => `<span data-i="${i}">${z}</span>`).join("")}</div>
@@ -4576,7 +4578,7 @@ function showCamera(){
   const snd = n => { try{ const a = new Audio("audio/" + n + ".mp3"); a.play().catch(() => {}); }catch(_){} };
   const camPic = () => CAMVIEW ? `url(${CAMVIEW}) center/cover` : "radial-gradient(ellipse 70% 50% at 30% 35%,#5a4a3c 0,transparent 75%),radial-gradient(ellipse 60% 45% at 75% 70%,#2f3a46 0,transparent 75%),#1a1714";
   const thumbPop = () => { const t = $("#cmth"); setTimeout(() => { t.style.background = camPic(); t.classList.remove("pop"); void t.offsetWidth; t.classList.add("pop"); }, 450); };
-  const blink = () => { const f = $("#cmfl"); f.classList.remove("go"); void f.offsetWidth; f.classList.add("go"); };
+  const blink = () => { const f = $("#cmfl"); f.classList.remove("go"); void f.offsetWidth; f.classList.add("go"); const g = $("#cmfl2"), v = $("#cmvf"); g.style.top = (v.offsetTop - 4) + "px"; g.style.height = (v.offsetHeight + 8) + "px"; g.classList.remove("go"); void g.offsetWidth; g.classList.add("go"); };
   let paused = 0;
   const tick = () => { if(!$("#cam")){ clearInterval(camT); return; } if(!paused) $("#cmrt").textContent = fmt(++sec); };
   $("#cmsh").onclick = () => {
