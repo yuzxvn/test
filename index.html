@@ -909,7 +909,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .yt2 .ysv .ysv_ch{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}.yt2 .ysv .ysv_ch img{width:32px;height:32px;border-radius:50%}
 .yt2 .ysv .ysv_sub{background:#fff;color:#0f0f0f;border-radius:18px;padding:8px 16px;font-size:13px;font-weight:600;cursor:pointer}
 .yt2 .ysv .ysv_ti{margin-top:12px;line-height:1.35;cursor:pointer}
-.yt2 .ysv .ysv_pg{position:absolute;left:0;right:0;bottom:105px;height:2px;background:#fff5}.yt2 .ysv .ysv_pg i{display:block;height:100%;width:0;background:#fff}
+.yt2 .ysv .ysv_nb{position:absolute;left:0;right:0;bottom:0;height:103px;background:#000;pointer-events:none}
+.ysv_pg{position:absolute;left:0;right:0;bottom:103px;height:2px;background:#fff5}.yt2 .ysv .ysv_pg i{display:block;height:100%;width:0;background:#fff}
 .yt2 .ybar>div>svg{width:28px;height:28px;margin:1px 0;flex:none}.yt2 .ybar>div{line-height:14px}.yt2 .ybar .me{margin:2px 0}
 .yt2 .ybar.dk{z-index:40;background:#000;border-top-color:#000;color:#fff}.yt2 .ybar.dk svg{filter:invert(1)}.yt2 .ybar.dk .pl{background:#262626}
 .yt2 .ysv .ysv_pa{position:absolute;left:50%;top:50%;margin:-34px 0 0 -34px;width:68px;height:68px;border-radius:50%;background:#0007;display:none;align-items:center;justify-content:center}
@@ -3629,7 +3630,7 @@ PJX 틱톡 :: @PJX_official_channel
     const step = d => { if(SHD.length < 2) return; ix = (ix + d + SHD.length) % SHD.length; liked = false; draw(); };
     const draw = () => {
       const d = SHD[ix];
-      ov.innerHTML = `<video src="${d.src}" playsinline loop></video><div class="ysv_sh"></div><div class="ysv_sb"></div>
+      ov.innerHTML = `<video src="${d.src}" playsinline loop></video><div class="ysv_nb"></div><div class="ysv_sh"></div><div class="ysv_sb"></div>
         <div class="ysv_pa"><svg width="34" height="34" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></div>
         <div class="ysv_tp">${W('<path d="M12 3l1.800 5.200L19 10l-5.200 1.800L12 17l-1.800-5.200L5 10l5.200-1.800z"/>', 28, 'fill="#fff" stroke="none"')}${W('<circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/>', 28)}${W('<circle cx="5" cy="12" r="1.600" fill="#fff"/><circle cx="12" cy="12" r="1.600" fill="#fff"/><circle cx="19" cy="12" r="1.600" fill="#fff"/>', 28)}</div>
         <div class="ysv_rt"><div data-a="l"><span>${W('<path d="M12 20s-8-4.800-8-10.500A4.500 4.500 0 0 1 12 7a4.500 4.500 0 0 1 8 2.500C20 15.200 12 20 12 20z"' + (liked ? ' fill="#ff2d55" stroke="#ff2d55"' : "") + "/>", 36)}</span>${d.like}</div>
