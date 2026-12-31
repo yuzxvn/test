@@ -980,6 +980,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .yw .yw_ci>img.yw_av{width:24px;height:24px;border-radius:50%;flex:none;object-fit:cover;background:#ddd}
 .yw .yw_ci .yw_bd{flex:1;min-width:0}
 .yw .yw_ci .yw_nm{font-size:12px;color:#606060;line-height:16px;white-space:nowrap}.yw .yw_ci .yw_nm em{font-style:normal;margin:0 4px}
+.yw .yw_ac span.yw_hb{position:relative;display:block;width:18px;height:18px;min-width:0;margin:0 0 0 -8px;flex:none;cursor:default}.yw .yw_hb img{width:18px;height:18px;border-radius:50%;object-fit:cover;display:block}.yw .yw_hb svg{position:absolute;right:-5px;bottom:-4px;width:11px;height:11px;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff)}
 .yw .yw_ci .yw_nm .yw_own{display:inline-block;background:#0f0f0f;color:#fff;border-radius:9px;padding:1.5px 8px 0;box-sizing:border-box;height:18px;line-height:16px;font-size:12px;vertical-align:middle}
 .yw .yw_ci .yw_tx{font-size:14px;line-height:17.5px;margin-top:3px;letter-spacing:-.2px;padding-right:22px;word-break:break-word;white-space:pre-wrap}.yw .yw_ci .yw_tx b{color:#065fd4;font-weight:400}
 .yw .yw_ci .yw_dm{position:absolute;right:12px;top:20px}
@@ -3267,7 +3268,10 @@ function ytWatch(host, key){
   q(".yw_ch").style.pointerEvents = "none"; /* 인기순만 보이게 고정: 회원·최신순은 눌러도 반응 없음 */
   const bindList = () => {
     const L = q("#ywl");
-    L.querySelectorAll("[data-l]").forEach(s => s.onclick = () => { const on = s.dataset.on === "1"; s.dataset.on = on ? "0" : "1"; s.firstChild.outerHTML = up(!on, 20); });
+    L.querySelectorAll("[data-l]").forEach(s => s.onclick = () => { const on = s.dataset.on === "1"; s.dataset.on = on ? "0" : "1"; s.firstChild.outerHTML = up(!on, 20);
+      /* 내(유람) 계정으로 좋아요 → 답글 아이콘 오른쪽에 '크리에이터 하트' 배지 */
+      const ds = s.parentNode.lastElementChild, old = s.parentNode.querySelector(".yw_hb");
+      if(on){ if(old) old.remove(); } else if(!old && ds) ds.insertAdjacentHTML("afterend", `<span class="yw_hb"><img src="${YY.av}" alt=""><svg viewBox="0 0 24 24"><path d="M12 21s-7.500-4.600-9.300-9.200C1.600 8.600 3.500 5 7 5c2 0 3.500 1.200 5 3 1.500-1.800 3-3 5-3 3.500 0 5.400 3.600 4.300 6.800C19.500 16.400 12 21 12 21z" fill="#ff2d3c"/></svg></span>`); });
     L.querySelectorAll("[data-d]").forEach(s => s.onclick = () => { const on = s.dataset.on === "1"; s.dataset.on = on ? "0" : "1"; s.firstChild.outerHTML = dn(!on, 20); });
     L.querySelectorAll("[data-rp]").forEach(r => r.onclick = () => {
       const box = r.nextElementSibling, open = box.dataset.o === "1";
